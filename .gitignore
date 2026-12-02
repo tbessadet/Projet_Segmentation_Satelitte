@@ -20,3 +20,7 @@ Thumbs.db
 CLAUDE.md
 code/data/images/TLS_1d_2021-06-15_10-41-20_reflectance_rect.bsq
 code/data/images/TLS_1d_2021-06-15_10-41-20_reflectance_rect.tif
+
+# Ajoutes automatiquement par sync (fichiers > 50 Mo)
+/code/data/inputs/data_pixel_1_images_0_1_2_3_4_5_6_7_8__.hdf5
+/code/data/inputs/samples_pixel_1_images_0_1_2_3_4_5_6_7_8__.hdf5
