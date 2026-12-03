@@ -19,9 +19,28 @@ Thumbs.db
 
 # Regles perso pour Claude (depot partage)
 CLAUDE.md
-code/data/images/TLS_1d_2021-06-15_10-41-20_reflectance_rect.bsq
-code/data/images/TLS_1d_2021-06-15_10-41-20_reflectance_rect.tif
+code/data/images/*.bsq
+code/data/images/*.tif
 
 # Ajoutes automatiquement par sync (fichiers > 50 Mo)
 /code/data/inputs/data_pixel_1_images_0_1_2_3_4_5_6_7_8__.hdf5
 /code/data/inputs/samples_pixel_1_images_0_1_2_3_4_5_6_7_8__.hdf5
+/code/best_semseg.pt
+/code/data/images/TLS_1b_2021-06-15_10-41-20_reflectance_rect.bsq
+/code/data/images/TLS_1b_2021-06-15_10-41-20_reflectance_rect.tif
+/code/data/images/TLS_1c_2021-06-15_10-41-20_reflectance_rect.bsq
+/code/data/images/TLS_1c_2021-06-15_10-41-20_reflectance_rect.tif
+/code/data/images/TLS_1d_2021-06-15_10-41-20_reflectance_rect.bsq
+/code/data/images/TLS_1d_2021-06-15_10-41-20_reflectance_rect.tif
+/code/data/images/TLS_1e_2021-06-15_10-41-20_reflectance_rect.bsq
+/code/data/images/TLS_1e_2021-06-15_10-41-20_reflectance_rect.tif
+/code/data/images/TLS_3a_2021-06-15_11-10-12_reflectance_rect.bsq
+/code/data/images/TLS_3a_2021-06-15_11-10-12_reflectance_rect.tif
+/code/data/images/TLS_3d_2021-06-15_11-10-12_reflectance_rect.bsq
+/code/data/images/TLS_3d_2021-06-15_11-10-12_reflectance_rect.tif
+/code/data/images/TLS_3e_2021-06-15_11-10-12_reflectance_rect.bsq
+/code/data/images/TLS_3e_2021-06-15_11-10-12_reflectance_rect.tif
+/code/data/images/TLS_5c_2021-06-15_11-40-13_reflectance_rect.bsq
+/code/data/images/TLS_5c_2021-06-15_11-40-13_reflectance_rect.tif
+/code/data/images/TLS_9c_2021-06-15_12-56-29_reflectance_rect.bsq
+/code/data/images/TLS_9c_2021-06-15_12-56-29_reflectance_rect.tif
