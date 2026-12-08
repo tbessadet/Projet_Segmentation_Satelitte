@@ -1,0 +1,3 @@
+| method | n_seeds | model_params | val_oa | val_miou | test_oa | test_miou | params | params_trainable | out_MB | ms_per_batch | peak_gpu_MB | noise_sensitivity | probe_oa | probe_f1_macro | silhouette_val | feature_dim |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| current | 1 | 1.456e+07 | 0.6785 | 0.3447 | 0.7013 | 0.3371 | 832 | 832 | 248 | 5.324 | 1170 | 0.06917 | 0.7484 | 0.6446 | 0.1352 | 1984 |

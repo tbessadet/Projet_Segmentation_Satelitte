@@ -44,3 +44,4 @@ code/data/images/*.tif
 /code/data/images/TLS_5c_2021-06-15_11-40-13_reflectance_rect.tif
 /code/data/images/TLS_9c_2021-06-15_12-56-29_reflectance_rect.bsq
 /code/data/images/TLS_9c_2021-06-15_12-56-29_reflectance_rect.tif
+/code/results_embeddings/best_current_s0.pt
