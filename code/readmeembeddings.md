@@ -176,10 +176,12 @@ Dans ce projet, les méthodes ne produisent pas nécessairement un seul vecteur 
 Un token est une représentation vectorielle d'une partie du spectre ou d'une information spectrale transformée.
 
 La sortie commune des modules est organisée comme suit :
-
+$$
 \[
 E \in \mathbb{R}^{B \times H \times W \times S \times D}
 \]
+$$
+
 
 où :
 
