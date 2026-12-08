@@ -154,10 +154,7 @@ Dans notre cas, après le filtrage des bandes invalides (BBL), chaque pixel est 
 
 On peut représenter une image sous la forme :
 
-\[
 X \in \mathbb{R}^{B \times C \times H \times W}
-\]
-
 avec :
 
 - \(B\) : taille du batch ;
@@ -176,11 +173,10 @@ Dans ce projet, les méthodes ne produisent pas nécessairement un seul vecteur 
 Un token est une représentation vectorielle d'une partie du spectre ou d'une information spectrale transformée.
 
 La sortie commune des modules est organisée comme suit :
-$$
+
 \[
 E \in \mathbb{R}^{B \times H \times W \times S \times D}
 \]
-$$
 
 
 où :
