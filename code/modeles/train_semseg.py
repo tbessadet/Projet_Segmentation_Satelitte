@@ -22,7 +22,6 @@ def prep_x(x):
     """(B, H, W, C) -> (B, C, H, W)."""
     return x.permute(0, 3, 1, 2).contiguous()
 
-
 def prep_y(y):
     """Décale les labels (0 -> -1 -> IGNORE) pour obtenir des classes 0..K-1."""
     y = y.long() - LABEL_OFFSET
